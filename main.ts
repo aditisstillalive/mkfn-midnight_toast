@@ -9,15 +9,16 @@ const LIMIT = 600;
 const MAX_PANTRY = 4;
 
 const NAME = "Crème Brûlée French Toast";
-const HOOK = "custard-soft inside, a shatter-crisp burnt-sugar lid on top.";
+// Revision 2: aroma and a finishing touch for criterion 2, a hot-sugar cue for beginners.
+const HOOK = "custard-soft middle, butter-crisp edges and a burnt-sugar lid that cracks under your fork.";
 const BREAD = "1 thick slice of bread (day-old is best)";
 const PANTRY = ["1 egg", "3 tbsp milk", "1 tbsp butter", "1 tbsp sugar"];
 const STEPS = [
   "Whisk egg and milk in a shallow bowl.",
   "Soak the bread 20 sec per side.",
   "Melt butter in a nonstick pan on medium; fry 2 min per side till golden.",
-  "Sprinkle sugar over the top, flip sugar-side down and cook 45-60 sec till it melts to amber.",
-  "Slide onto a plate and wait 1 min for the top to set like glass.",
+  "Sprinkle sugar over the top, flip sugar-side down and cook 45-60 sec till it melts to amber and smells of caramel.",
+  "Slide onto a plate sugar-side up (it's very hot); wait 1 min till it sets like glass, then crack in.",
 ];
 
 function assemble(): string {
