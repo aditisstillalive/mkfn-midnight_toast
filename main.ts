@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LIMIT = 600;
+const LIMIT = 590; // the gate allows 600; keep a 10-byte margin
 const MAX_PANTRY = 4;
 
 const NAME = "Crème Brûlée French Toast";
@@ -15,10 +15,10 @@ const BREAD = "1 thick slice of bread (day-old is best)";
 const PANTRY = ["1 egg", "3 tbsp milk", "1 tbsp butter", "1 tbsp sugar"];
 const STEPS = [
   "Whisk egg and milk in a shallow bowl.",
-  "Soak the bread 20 sec per side.",
-  "Melt butter in a nonstick pan on medium; fry 2 min per side till golden.",
+  "Soak bread 20 sec per side.",
+  "Melt butter in a nonstick pan on medium-low; fry 2-3 min per side till golden.",
   "Sprinkle sugar over the top, flip sugar-side down and cook 45-60 sec till it melts to amber and smells of caramel.",
-  "Slide onto a plate sugar-side up (it's very hot); wait 1 min till it sets like glass, then crack in.",
+  "Plate it sugar-side up (very hot!); wait 1 min till it sets like glass, then crack in.",
 ];
 
 function assemble(): string {
